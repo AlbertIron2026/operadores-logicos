@@ -55,16 +55,6 @@ else{
 if(edad>=18 && (lugar != "barcelona" && lugar != "Barcelona")){
     //comparacion redundante que no hace falta
     alert("pagas precio completo");
-} else{ // edad o lugar incorrectos
+} else{ 
     alert("vives en " + lugar + " y tienes " + edad + " años");
 }
-
-/*
-GANADOR DE LA CARRERA
-si el ganador de la carrera es valenciano y come galletas, 
-o bien es francés y come yogur,  
-o bien NO es chino y come fideos, 
-=> le damos el primer premio de la carrera
-si no cumple alguna de estas condiciones, no le damos el premio
-
-*/
